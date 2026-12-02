@@ -1,0 +1,10 @@
+#calculator
+a=int(input("enter first number:"))
+b=int(input("enter the second number:"))
+print("Addition:",a+b)
+print("Subtraction:",a-b)
+print("Multiplication:",a*b)
+print("Division:",a/b)
+print("Floor division:",a//b)
+print("Modulus:",a%b)
+print("Exponentiation:",a**b)
