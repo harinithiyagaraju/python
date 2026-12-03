@@ -1,0 +1,14 @@
+units=int(input())
+if units<=100:
+    bill=units*2
+    print("total bill :",bill)
+elif units<=200:
+    bill=100*2+(units-100)*3
+    print("total bill :",bill)
+elif units<=300:
+    bill=100*2+100*3+(units-200)*5
+    print("total bill :",bill)
+else:
+    bill=100*2+100*3+100*5+(units-300)*7
+    print("total bill :",bill)
+
